@@ -8,7 +8,10 @@
 # Once you've gone to the website, remove these values.
 
 # FROM php:7.1.4-fpm
-FROM wordpress:4.7.4-apache
+#FROM wordpress:4.7.4-apache
+#FROM wordpress:php7.2-apache
+FROM wordpress:php8.5-apache
 
 RUN rm -rf /var/www/html/*
+RUN echo "Nothing here" > /var/www/html/index.php
 
