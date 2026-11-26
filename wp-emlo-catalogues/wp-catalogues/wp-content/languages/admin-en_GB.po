@@ -2,14 +2,22 @@
 # This file is distributed under the same license as the WordPress - 6.9.x - Administration package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-12-30 11:47:57+0000\n"
+"PO-Revision-Date: 2026-11-18 18:49:09+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: GlotPress/4.0.3\n"
+"X-Generator: GlotPress/4.1.0\n"
 "Language: en_GB\n"
 "Project-Id-Version: WordPress - 6.9.x - Administration\n"
+
+#: wp-admin/includes/comment.php:172 wp-admin/includes/comment.php:196
+msgid "Sorry, you are not allowed to move this comment to that post."
+msgstr "Sorry, you are not allowed to move this comment to that post."
+
+#: wp-admin/includes/comment.php:87
+msgid "The comment type cannot be changed."
+msgstr "The comment type cannot be changed."
 
 #: wp-admin/widgets-form.php:413
 msgid "Enable accessibility mode"
@@ -426,7 +434,7 @@ msgstr "Verifying the unpacked files&#8230;"
 msgid "The update could not be unpacked"
 msgstr "The update could not be unpacked"
 
-#: wp-admin/includes/update-core.php:1577
+#: wp-admin/includes/update-core.php:1578
 msgid "Upgrading database&#8230;"
 msgstr "Upgrading database&#8230;"
 
@@ -653,10 +661,6 @@ msgstr "Comment Moderation"
 msgid "Hold a comment in the queue if it contains %s or more links. (A common characteristic of comment spam is a large number of hyperlinks.)"
 msgstr "Hold a comment in the queue if it contains %s or more links. (A common characteristic of comment spam is a large number of hyperlinks.)"
 
-#: wp-admin/options-discussion.php:195
-msgid "When a comment contains any of these words in its content, author name, URL, email, IP address, or browser&#8217;s user agent string, it will be held in the <a href=\"edit-comments.php?comment_status=moderated\">moderation queue</a>. One word or IP address per line. It will match inside words, so &#8220;press&#8221; will match &#8220;WordPress&#8221;."
-msgstr "When a comment contains any of these words in its content, author name, URL, email, IP address, or browser&#8217;s user agent string, it will be held in the <a href=\"edit-comments.php?comment_status=moderated\">moderation queue</a>. One word or IP address per line. It will match inside words, so &#8220;press&#8221; will match &#8220;WordPress&#8221;."
-
 #: wp-admin/options-discussion.php:205
 msgid "When a comment contains any of these words in its content, author name, URL, email, IP address, or browser&#8217;s user agent string, it will be put in the Trash. One word or IP address per line. It will match inside words, so &#8220;press&#8221; will match &#8220;WordPress&#8221;."
 msgstr "When a comment contains any of these words in its content, author name, URL, email, IP address, or browser&#8217;s user agent string, it will be put in the Bin. One word or IP address per line. It will match inside words, so &#8220;press&#8221; will match &#8220;WordPress&#8221;."
@@ -694,6 +698,10 @@ msgstr "PG &#8212; Possibly offensive, usually for audiences 13 and above"
 #: wp-admin/options-discussion.php:250
 msgid "R &#8212; Intended for adult audiences above 17"
 msgstr "R &#8212; Intended for adult audiences above 17"
+
+#: wp-admin/options-discussion.php:195
+msgid "When a comment contains any of these words in its content, author name, URL, email, IP address, or browser&#8217;s user agent string, it will be held in the <a href=\"edit-comments.php?comment_status=moderated\">moderation queue</a>. One word or IP address per line. It will match inside words, so &#8220;press&#8221; will match &#8220;WordPress&#8221;."
+msgstr "When a comment contains any of these words in its content, author name, URL, email, IP address, or browser&#8217;s user agent string, it will be held in the <a href=\"edit-comments.php?comment_status=moderated\">moderation queue</a>. One word or IP address per line. It will match inside words, so &#8220;press&#8221; will match &#8220;WordPress&#8221;."
 
 #. translators: Content suitability rating:
 #. https://en.wikipedia.org/wiki/Motion_Picture_Association_of_America_film_rating_system
@@ -2001,7 +2009,7 @@ msgid "You can upload media files here without creating a post first. This allow
 msgstr "You can upload media files here without creating a post first. This allows you to upload files to use with posts and pages later and/or to get a web link for a particular file that you can share. There are three options for uploading files:"
 
 #. translators: 1: WordPress version, 2: URL to About screen.
-#: wp-admin/includes/update-core.php:1718 wp-admin/update-core.php:931
+#: wp-admin/includes/update-core.php:1719 wp-admin/update-core.php:931
 msgid "Welcome to WordPress %1$s. <a href=\"%2$s\">Learn more</a>."
 msgstr "Welcome to WordPress %1$s. <a href=\"%2$s\">Learn more</a>."
 
@@ -2251,7 +2259,7 @@ msgid "To install the theme so you can preview it with your site&#8217;s content
 msgstr "To install the theme so you can preview it with your site&#8217;s content and customise its theme options, click the \"Install\" button at the top of the left-hand pane. The theme files will be downloaded to your website automatically. When this is complete, the theme is now available for activation, which you can do by clicking the \"Activate\" link, or by navigating to your Manage Themes screen and clicking the \"Live Preview\" link under any installed theme&#8217;s thumbnail image."
 
 #. translators: 1: WordPress version, 2: URL to About screen.
-#: wp-admin/includes/update-core.php:1710 wp-admin/update-core.php:923
+#: wp-admin/includes/update-core.php:1711 wp-admin/update-core.php:923
 msgid "Welcome to WordPress %1$s. You will be redirected to the About WordPress screen. If not, click <a href=\"%2$s\">here</a>."
 msgstr "Welcome to WordPress %1$s. You will be redirected to the About WordPress screen. If not, click <a href=\"%2$s\">here</a>."
 
@@ -2509,7 +2517,7 @@ msgstr "Compare two different revisions by <strong>selecting the &#8220;Compare 
 msgid "Preparing to install the latest version&#8230;"
 msgstr "Preparing to install the latest version&#8230;"
 
-#: wp-admin/includes/update-core.php:1322
+#: wp-admin/includes/update-core.php:1323
 msgid "Copying the required files&#8230;"
 msgstr "Copying the required files&#8230;"
 
@@ -2565,7 +2573,7 @@ msgstr "Upgrading to a newer version of the same theme will override changes mad
 msgid "Create a brand new user and add them to this site."
 msgstr "Create a brand new user and add them to this site."
 
-#: wp-admin/includes/update-core.php:1408
+#: wp-admin/includes/update-core.php:1409
 msgid "There is not enough free disk space to complete the update."
 msgstr "There is not enough free disk space to complete the update."
 
@@ -2573,8 +2581,8 @@ msgstr "There is not enough free disk space to complete the update."
 msgid "Translations"
 msgstr "Translations"
 
-#: wp-admin/includes/update-core.php:1305
-#: wp-admin/includes/update-core.php:1341
+#: wp-admin/includes/update-core.php:1306
+#: wp-admin/includes/update-core.php:1342
 msgid "The update cannot be installed because your site is unable to copy some files. This is usually due to inconsistent file permissions."
 msgstr "The update cannot be installed because your site is unable to copy some files. This is usually due to inconsistent file permissions."
 
@@ -5321,7 +5329,7 @@ msgstr "Invalid data provided."
 msgid "Could not access filesystem"
 msgstr "Could not access filesystem"
 
-#: wp-admin/includes/class-wp-upgrader.php:190 wp-admin/includes/plugin.php:952
+#: wp-admin/includes/class-wp-upgrader.php:190 wp-admin/includes/plugin.php:958
 #: wp-admin/includes/theme.php:66
 msgid "Filesystem error."
 msgstr "Filesystem error."
@@ -5330,7 +5338,7 @@ msgstr "Filesystem error."
 msgid "Unable to locate WordPress root directory."
 msgstr "Unable to locate WordPress root directory."
 
-#: wp-admin/includes/class-wp-upgrader.php:194 wp-admin/includes/plugin.php:958
+#: wp-admin/includes/class-wp-upgrader.php:194 wp-admin/includes/plugin.php:964
 msgid "Unable to locate WordPress plugin directory."
 msgstr "Unable to locate WordPress plugin directory."
 
@@ -5358,12 +5366,12 @@ msgid "Could not create directory."
 msgstr "Could not create directory."
 
 #: wp-admin/includes/class-wp-upgrader.php:209
-#: wp-admin/includes/update-core.php:1313
+#: wp-admin/includes/update-core.php:1314
 msgid "Enabling Maintenance mode&#8230;"
 msgstr "Enabling Maintenance mode&#8230;"
 
 #: wp-admin/includes/class-wp-upgrader.php:210
-#: wp-admin/includes/update-core.php:1462
+#: wp-admin/includes/update-core.php:1463
 msgid "Disabling Maintenance mode&#8230;"
 msgstr "Disabling Maintenance mode&#8230;"
 
@@ -5527,7 +5535,7 @@ msgid "Could not extract file from archive."
 msgstr "Could not extract file from archive."
 
 #: wp-admin/includes/file.php:1831 wp-admin/includes/file.php:1990
-#: wp-admin/includes/file.php:2048 wp-admin/includes/update-core.php:1515
+#: wp-admin/includes/file.php:2048 wp-admin/includes/update-core.php:1516
 msgid "Could not copy file."
 msgstr "Could not copy file."
 
@@ -6063,40 +6071,42 @@ msgstr "Average Rating"
 msgid "<strong>Warning:</strong> This plugin <strong>has not been tested</strong> with your current version of WordPress."
 msgstr "<strong>Warning:</strong> this plugin <strong>has not been tested</strong> with your current version of WordPress."
 
-#: wp-admin/includes/plugin.php:735
+#: wp-admin/includes/plugin.php:741
 msgid "The plugin generated unexpected output."
 msgstr "The plugin generated unexpected output."
 
-#: wp-admin/includes/plugin.php:886
+#: wp-admin/includes/plugin.php:892
 msgid "One of the plugins is invalid."
 msgstr "One of the plugins is invalid."
 
 #. translators: %s: Comma-separated list of plugin filenames.
-#: wp-admin/includes/plugin.php:1051
+#: wp-admin/includes/plugin.php:1057
 msgid "Could not fully remove the plugins %s."
 msgstr "Could not fully remove the plugins %s."
 
-#: wp-admin/includes/plugin.php:1111
+#: wp-admin/includes/plugin.php:1117
 msgid "Invalid plugin path."
 msgstr "Invalid plugin path."
 
-#: wp-admin/includes/plugin.php:1114
+#: wp-admin/includes/plugin.php:1120
 msgid "Plugin file does not exist."
 msgstr "Plugin file does not exist."
 
-#: wp-admin/includes/plugin.php:1119
+#: wp-admin/includes/plugin.php:1125
 msgid "The plugin does not have a valid header."
 msgstr "The plugin does not have a valid header."
 
-#: wp-admin/includes/post.php:35 wp-admin/includes/post.php:80
+#: wp-admin/includes/post.php:35 wp-admin/includes/post.php:49
+#: wp-admin/includes/post.php:94
 msgid "Sorry, you are not allowed to edit pages as this user."
 msgstr "Sorry, you are not allowed to edit pages as this user."
 
-#: wp-admin/includes/post.php:37 wp-admin/includes/post.php:82
+#: wp-admin/includes/post.php:37 wp-admin/includes/post.php:51
+#: wp-admin/includes/post.php:96
 msgid "Sorry, you are not allowed to edit posts as this user."
 msgstr "Sorry, you are not allowed to edit posts as this user."
 
-#: wp-admin/includes/post.php:767
+#: wp-admin/includes/post.php:781
 msgid "Auto Draft"
 msgstr "Auto Draft"
 
@@ -6222,7 +6232,7 @@ msgstr "%1$s <span class=\"count\">(%2$s)</span>"
 msgid "Change role to&hellip;"
 msgstr "Change role to&hellip;"
 
-#: wp-admin/includes/misc.php:1362 wp-admin/includes/post.php:2158
+#: wp-admin/includes/misc.php:1362 wp-admin/includes/post.php:2172
 #: wp-admin/widgets-form.php:379
 msgid "Error while saving."
 msgstr "Error while saving."
@@ -6339,11 +6349,11 @@ msgstr "Custom site inactive message."
 msgid "Custom site suspended message."
 msgstr "Custom site suspended message."
 
-#: wp-admin/includes/post.php:924
+#: wp-admin/includes/post.php:938
 msgid "Sorry, you are not allowed to create pages on this site."
 msgstr "Sorry, you are not allowed to create pages on this site."
 
-#: wp-admin/includes/post.php:926
+#: wp-admin/includes/post.php:940
 msgid "Sorry, you are not allowed to create posts or drafts on this site."
 msgstr "Sorry, you are not allowed to create posts or drafts on this site."
 
@@ -6946,7 +6956,7 @@ msgstr "Audio Format:"
 msgid "Audio Codec:"
 msgstr "Audio Codec:"
 
-#: wp-admin/includes/post.php:1929
+#: wp-admin/includes/post.php:1943
 msgid "Your latest changes were saved as a revision."
 msgstr "Your latest changes were saved as a revision."
 
@@ -7485,11 +7495,11 @@ msgstr "Warning"
 msgid "The %1$s plugin header is deprecated. Use %2$s instead."
 msgstr "The %1$s plugin header is deprecated. Use %2$s instead."
 
-#: wp-admin/includes/post.php:1615
+#: wp-admin/includes/post.php:1629
 msgid "Edit permalink"
 msgstr "Edit permalink"
 
-#: wp-admin/includes/post.php:1928
+#: wp-admin/includes/post.php:1942
 msgid "Saving revision&hellip;"
 msgstr "Saving revision&hellip;"
 
@@ -7624,7 +7634,7 @@ msgid_plural "Reviews with %1$d stars: %2$s. Opens in a new tab."
 msgstr[0] "Reviews with %1$d star: %2$s. Opens in a new tab."
 msgstr[1] "Reviews with %1$d stars: %2$s. Opens in a new tab."
 
-#: wp-admin/includes/post.php:1689
+#: wp-admin/includes/post.php:1703
 msgid "Click the image to edit or update"
 msgstr "Click the image to edit or update"
 
@@ -7901,12 +7911,12 @@ msgid "Custom installation script."
 msgstr "Custom installation script."
 
 #. translators: %s: User's display name.
-#: wp-admin/includes/post.php:1885
+#: wp-admin/includes/post.php:1899
 msgid "%s is currently editing this post. Do you want to take over?"
 msgstr "%s is currently editing this post. Do you want to take over?"
 
 #. translators: %s: User's display name.
-#: wp-admin/includes/post.php:1888
+#: wp-admin/includes/post.php:1902
 msgid "%s is currently editing this post."
 msgstr "%s is currently editing this post."
 
@@ -7915,7 +7925,7 @@ msgid "Theme Installation"
 msgstr "Theme Installation"
 
 #. translators: %s: Plugin filename.
-#: wp-admin/includes/plugin.php:1048
+#: wp-admin/includes/plugin.php:1054
 msgid "Could not fully remove the plugin %s."
 msgstr "Could not fully remove the plugin %s."
 
@@ -8100,12 +8110,12 @@ msgid "If you are a member of a regulated industry, or if you are subject to add
 msgstr "If you are a member of a regulated industry, or if you are subject to additional privacy laws, you may be required to disclose that information here."
 
 #. translators: %s: admin_init
-#: wp-admin/includes/plugin.php:2435
+#: wp-admin/includes/plugin.php:2441
 msgid "The suggested privacy policy content should be added only in wp-admin by using the %s (or later) action."
 msgstr "The suggested privacy policy content should be added only in wp-admin by using the %s (or later) action."
 
 #. translators: %s: admin_init
-#: wp-admin/includes/plugin.php:2446
+#: wp-admin/includes/plugin.php:2452
 msgid "The suggested privacy policy content should be added by using the %s (or later) action. Please see the inline documentation."
 msgstr "The suggested privacy policy content should be added by using the %s (or later) action. Please see the inline documentation."
 
@@ -8187,15 +8197,15 @@ msgstr "Custom PHP error message."
 msgid "Custom PHP fatal error handler."
 msgstr "Custom PHP fatal error handler."
 
-#: wp-admin/includes/plugin.php:2559
+#: wp-admin/includes/plugin.php:2565
 msgid "Could not resume the plugin."
 msgstr "Could not resume the plugin."
 
-#: wp-admin/includes/plugin.php:2589
+#: wp-admin/includes/plugin.php:2595
 msgid "One or more plugins failed to load properly."
 msgstr "One or more plugins failed to load properly."
 
-#: wp-admin/includes/plugin.php:2590
+#: wp-admin/includes/plugin.php:2596
 msgid "You can find more details and make changes on the Plugins screen."
 msgstr "You can find more details and make changes on the Plugins screen."
 
@@ -8834,7 +8844,7 @@ msgstr "The authenticity of %s could not be verified as no signature was found."
 msgid "The authenticity of %s could not be verified."
 msgstr "The authenticity of %s could not be verified."
 
-#: wp-admin/includes/plugin.php:2592 wp-admin/includes/plugin.php:2674
+#: wp-admin/includes/plugin.php:2598 wp-admin/includes/plugin.php:2680
 msgid "Go to the Plugins screen"
 msgstr "Go to the Plugins screen"
 
@@ -9032,7 +9042,7 @@ msgstr "Results are still loading&hellip;"
 
 #. translators: %s: add_menu_page()
 #. translators: %s: add_submenu_page()
-#: wp-admin/includes/plugin.php:1419 wp-admin/includes/plugin.php:1523
+#: wp-admin/includes/plugin.php:1425 wp-admin/includes/plugin.php:1529
 msgid "The seventh parameter passed to %s should be numeric representing menu position."
 msgstr "The seventh parameter passed to %s should be numeric representing menu position."
 
@@ -9172,21 +9182,21 @@ msgstr "Move %s box down"
 
 #. translators: 1: Current WordPress version, 2: Current PHP version, 3: Plugin
 #. name, 4: Required WordPress version, 5: Required PHP version.
-#: wp-admin/includes/plugin.php:1168
+#: wp-admin/includes/plugin.php:1174
 msgctxt "plugin"
 msgid "<strong>Error:</strong> Current versions of WordPress (%1$s) and PHP (%2$s) do not meet minimum requirements for %3$s. The plugin requires WordPress %4$s and PHP %5$s."
 msgstr "<strong>Error:</strong> current versions of WordPress (%1$s) and PHP (%2$s) do not meet the minimum requirements for %3$s. The plugin requires WordPress %4$s and PHP %5$s."
 
 #. translators: 1: Current PHP version, 2: Plugin name, 3: Required PHP
 #. version.
-#: wp-admin/includes/plugin.php:1181
+#: wp-admin/includes/plugin.php:1187
 msgctxt "plugin"
 msgid "<strong>Error:</strong> Current PHP version (%1$s) does not meet minimum requirements for %2$s. The plugin requires PHP %3$s."
 msgstr "<strong>Error:</strong> current PHP version (%1$s) does not meet the minimum requirements for %2$s. The plugin requires PHP %3$s."
 
 #. translators: 1: Current WordPress version, 2: Plugin name, 3: Required
 #. WordPress version.
-#: wp-admin/includes/plugin.php:1192
+#: wp-admin/includes/plugin.php:1198
 msgctxt "plugin"
 msgid "<strong>Error:</strong> Current WordPress version (%1$s) does not meet minimum requirements for %2$s. The plugin requires WordPress %3$s."
 msgstr "<strong>Error:</strong> current WordPress version (%1$s) does not meet the minimum requirements for %2$s. The plugin requires WordPress %3$s."
@@ -9544,18 +9554,18 @@ msgstr "Unable to encode the personal data for export. Error: %s"
 
 #. translators: 1: Name of deactivated plugin, 2: Plugin version deactivated,
 #. 3: Current WP version, 4: Compatible plugin version.
-#: wp-admin/includes/plugin.php:2648
+#: wp-admin/includes/plugin.php:2654
 msgid "%1$s %2$s was deactivated due to incompatibility with WordPress %3$s, please upgrade to %1$s %4$s or later."
 msgstr "%1$s %2$s was deactivated due to incompatibility with WordPress %3$s, please upgrade to %1$s %4$s or later."
 
 #. translators: 1: Name of deactivated plugin, 2: Plugin version deactivated,
 #. 3: Current WP version.
-#: wp-admin/includes/plugin.php:2657
+#: wp-admin/includes/plugin.php:2663
 msgid "%1$s %2$s was deactivated due to incompatibility with WordPress %3$s."
 msgstr "%1$s %2$s was deactivated due to incompatibility with WordPress %3$s."
 
 #. translators: %s: Name of deactivated plugin.
-#: wp-admin/includes/plugin.php:2669
+#: wp-admin/includes/plugin.php:2675
 msgid "%s plugin deactivated during WordPress upgrade."
 msgstr "%s plugin deactivated during WordPress upgrade."
 
@@ -9668,7 +9678,7 @@ msgstr ""
 "All at ###SITENAME###\n"
 "###SITEURL###"
 
-#: wp-admin/includes/post.php:1600
+#: wp-admin/includes/post.php:1614
 msgid "Change Permalink Structure"
 msgstr "Change Permalink Structure"
 
@@ -10134,7 +10144,7 @@ msgstr "Update now"
 
 #. translators: 1: Plugin name, 2: Number of plugins, 3: A comma-separated list
 #. of plugin names.
-#: wp-admin/includes/plugin.php:1221
+#: wp-admin/includes/plugin.php:1227
 msgid "<strong>Error:</strong> %1$s requires %2$d plugin to be installed and activated: %3$s."
 msgid_plural "<strong>Error:</strong> %1$s requires %2$d plugins to be installed and activated: %3$s."
 msgstr[0] "<strong>Error:</strong> %1$s requires %2$d plugin to be installed and activated: %3$s."
@@ -10294,22 +10304,22 @@ msgstr "Sorry, you must be logged in to reply to a comment."
 msgid "Please provide a custom field value."
 msgstr "Please provide a custom field value."
 
-#: wp-admin/includes/ajax-actions.php:2085
+#: wp-admin/includes/ajax-actions.php:2099
 msgid "Someone"
 msgstr "Someone"
 
 #. translators: %s: User's display name.
-#: wp-admin/includes/ajax-actions.php:2092
+#: wp-admin/includes/ajax-actions.php:2106
 msgid "Saving is disabled: %s is currently editing this page."
 msgstr "Saving is disabled: %s is currently editing this page."
 
 #. translators: %s: User's display name.
-#: wp-admin/includes/ajax-actions.php:2088
+#: wp-admin/includes/ajax-actions.php:2102
 msgid "Saving is disabled: %s is currently editing this post."
 msgstr "Saving is disabled: %s is currently editing this post."
 
-#: wp-admin/includes/ajax-actions.php:2211
-#: wp-admin/includes/ajax-actions.php:2217
+#: wp-admin/includes/ajax-actions.php:2225
+#: wp-admin/includes/ajax-actions.php:2231
 #: wp-admin/includes/edit-tag-messages.php:18
 msgid "Item not updated."
 msgstr "Item not updated."
@@ -10470,13 +10480,13 @@ msgstr "Page restored to revision from %s."
 #. Post edited time.
 #. translators: 1: User's display name, 2: Date of last edit, 3: Time of last
 #. edit.
-#: wp-admin/edit-form-advanced.php:652 wp-admin/includes/ajax-actions.php:2902
+#: wp-admin/edit-form-advanced.php:652 wp-admin/includes/ajax-actions.php:2916
 msgid "Last edited by %1$s on %2$s at %3$s"
 msgstr "Last edited by %1$s on %2$s at %3$s"
 
 #. translators: 1: Post edited date, 2: Post edited time.
 #. translators: 1: Date of last edit, 2: Time of last edit.
-#: wp-admin/edit-form-advanced.php:660 wp-admin/includes/ajax-actions.php:2905
+#: wp-admin/edit-form-advanced.php:660 wp-admin/includes/ajax-actions.php:2919
 msgid "Last edited on %1$s at %2$s"
 msgstr "Last edited on %1$s at %2$s"
 
@@ -10966,7 +10976,7 @@ msgstr "Discussion Settings"
 msgid "Timezone"
 msgstr "Time zone"
 
-#: wp-admin/includes/ajax-actions.php:4917 wp-admin/plugin-editor.php:202
+#: wp-admin/includes/ajax-actions.php:4937 wp-admin/plugin-editor.php:202
 #: wp-admin/theme-editor.php:195
 msgid "File edited successfully."
 msgstr "File edited successfully."
@@ -11032,7 +11042,7 @@ msgid "You attempted to edit an item that does not exist. Perhaps it was deleted
 msgstr "You attempted to edit an item that does not exist. Perhaps it was deleted?"
 
 #: wp-admin/edit-tags.php:173 wp-admin/includes/class-wp-screen.php:297
-#: wp-admin/includes/post.php:2164 wp-admin/media-upload.php:47
+#: wp-admin/includes/post.php:2178 wp-admin/media-upload.php:47
 #: wp-admin/post.php:20 wp-admin/post.php:47 wp-admin/post.php:139
 #: wp-admin/term.php:43
 msgid "Sorry, you are not allowed to edit this item."
@@ -11084,7 +11094,7 @@ msgid "Edit menu item"
 msgstr "Edit menu item"
 
 #: wp-admin/includes/class-wp-automatic-updater.php:529
-#: wp-admin/includes/update-core.php:1704 wp-admin/update-core.php:919
+#: wp-admin/includes/update-core.php:1705 wp-admin/update-core.php:919
 msgid "WordPress updated successfully."
 msgstr "WordPress updated successfully."
 
@@ -11464,7 +11474,7 @@ msgstr "Date range:"
 msgid "Update package not available."
 msgstr "Update package not available."
 
-#: wp-admin/includes/ajax-actions.php:4706
+#: wp-admin/includes/ajax-actions.php:4726
 #: wp-admin/includes/class-plugin-upgrader.php:64
 #: wp-admin/includes/class-plugin-upgrader.php:91
 msgid "Plugin update failed."
@@ -11475,7 +11485,7 @@ msgstr "Plugin update failed."
 msgid "Plugin updated successfully."
 msgstr "Plugin updated successfully."
 
-#: wp-admin/includes/ajax-actions.php:4365
+#: wp-admin/includes/ajax-actions.php:4379
 #: wp-admin/includes/class-theme-upgrader.php:63
 #: wp-admin/includes/class-theme-upgrader.php:100
 msgid "Theme update failed."
@@ -11501,7 +11511,7 @@ msgstr "Update Theme"
 msgid "Network Enable"
 msgstr "Network Enable"
 
-#: wp-admin/includes/ajax-actions.php:4749 wp-admin/plugins.php:667
+#: wp-admin/includes/ajax-actions.php:4769 wp-admin/plugins.php:667
 msgid "You cannot delete a plugin while it is active on the main site."
 msgstr "You cannot delete a plugin while it is active on the main site."
 
@@ -11583,8 +11593,8 @@ msgstr[1] "Update Available <span class=\"count\">(%s)</span>"
 #. translators: %s: Theme version number.
 #. translators: %s: WordPress version.
 #. translators: %s: Theme version.
-#: wp-admin/includes/ajax-actions.php:4644
-#: wp-admin/includes/ajax-actions.php:4687
+#: wp-admin/includes/ajax-actions.php:4664
+#: wp-admin/includes/ajax-actions.php:4707
 #: wp-admin/includes/class-wp-debug-data.php:803
 #: wp-admin/includes/class-wp-debug-data.php:979
 #: wp-admin/includes/class-wp-debug-data.php:1367
@@ -11682,7 +11692,7 @@ msgstr "Adding Tags"
 
 #: wp-admin/includes/class-custom-image-header.php:915
 #: wp-admin/includes/class-custom-image-header.php:1074
-#: wp-admin/includes/class-custom-image-header.php:1420
+#: wp-admin/includes/class-custom-image-header.php:1426
 msgid "Image could not be processed. Please go back and try again."
 msgstr "Image could not be processed. Please go back and try again."
 
@@ -11903,7 +11913,7 @@ msgstr "Choose a Background Image"
 msgid "Choose a Custom Header"
 msgstr "Choose a Custom Header"
 
-#: wp-admin/includes/ajax-actions.php:2625
+#: wp-admin/includes/ajax-actions.php:2639
 #: wp-admin/includes/class-custom-background.php:524
 #: wp-admin/includes/class-custom-image-header.php:980
 msgid "The uploaded file is not a valid image. Please try again."
@@ -12289,7 +12299,7 @@ msgid "Keyboard users: When you are working in the visual editor, you can use %s
 msgstr "Keyboard users: When you are working in the visual editor, you can use %s to access the toolbar."
 
 #. translators: %s: URL that could not be embedded.
-#: wp-admin/includes/ajax-actions.php:3825
+#: wp-admin/includes/ajax-actions.php:3839
 msgid "%s failed to embed."
 msgstr "%s failed to embed."
 
@@ -12365,20 +12375,20 @@ msgstr "<strong>Post editor</strong> &mdash; Enter the text for your post. There
 msgid "You can insert media files by clicking the button above the post editor and following the directions. You can align or edit images using the inline formatting toolbar available in Visual mode."
 msgstr "You can insert media files by clicking the button above the post editor and following the directions. You can align or edit images using the inline formatting toolbar available in Visual mode."
 
-#: wp-admin/includes/ajax-actions.php:3859
+#: wp-admin/includes/ajax-actions.php:3873
 msgid "This preview is unavailable in the editor."
 msgstr "This preview is unavailable in the editor."
 
-#: wp-admin/includes/ajax-actions.php:3988
+#: wp-admin/includes/ajax-actions.php:4002
 msgid "Could not log out user sessions. Please try again."
 msgstr "Could not log out user sessions. Please try again."
 
-#: wp-admin/includes/ajax-actions.php:3997
+#: wp-admin/includes/ajax-actions.php:4011
 msgid "You are now logged out everywhere else."
 msgstr "You are now logged out everywhere else."
 
 #. translators: %s: User's display name.
-#: wp-admin/includes/ajax-actions.php:4001
+#: wp-admin/includes/ajax-actions.php:4015
 msgid "%s has been logged out."
 msgstr "%s has been logged out."
 
@@ -12498,7 +12508,7 @@ msgstr "Live Preview &#8220;%s&#8221;"
 msgid "Show more details"
 msgstr "Show more details"
 
-#: wp-admin/includes/ajax-actions.php:4026
+#: wp-admin/includes/ajax-actions.php:4040
 msgid "Image could not be processed."
 msgstr "Image could not be processed."
 
@@ -12525,7 +12535,7 @@ msgstr "No approved comments"
 msgid "The active theme does not support a flexible sized header image."
 msgstr "The active theme does not support a flexible sized header image."
 
-#: wp-admin/includes/ajax-actions.php:5577
+#: wp-admin/includes/ajax-actions.php:5597
 msgid "Sorry, you are not allowed to modify themes."
 msgstr "Sorry, you are not allowed to modify themes."
 
@@ -12846,35 +12856,35 @@ msgstr "You can filter the list of posts by post status using the text links abo
 msgid "Sorry, you are not allowed to export the content of this site."
 msgstr "Sorry, you are not allowed to export the content of this site."
 
-#: wp-admin/includes/ajax-actions.php:4165
-#: wp-admin/includes/ajax-actions.php:4291
-#: wp-admin/includes/ajax-actions.php:4386
+#: wp-admin/includes/ajax-actions.php:4179
+#: wp-admin/includes/ajax-actions.php:4305
+#: wp-admin/includes/ajax-actions.php:4400
 msgid "No theme specified."
 msgstr "No theme specified."
 
-#: wp-admin/includes/ajax-actions.php:4178 wp-admin/theme-install.php:16
+#: wp-admin/includes/ajax-actions.php:4192 wp-admin/theme-install.php:16
 #: wp-admin/update.php:262 wp-admin/update.php:304 wp-admin/update.php:342
 msgid "Sorry, you are not allowed to install themes on this site."
 msgstr "Sorry, you are not allowed to install themes on this site."
 
-#: wp-admin/includes/ajax-actions.php:4398
+#: wp-admin/includes/ajax-actions.php:4412
 msgid "Sorry, you are not allowed to delete themes on this site."
 msgstr "Sorry, you are not allowed to delete themes on this site."
 
-#: wp-admin/includes/ajax-actions.php:4436
+#: wp-admin/includes/ajax-actions.php:4450
 msgid "Theme could not be deleted."
 msgstr "Theme could not be deleted."
 
-#: wp-admin/includes/ajax-actions.php:4580
+#: wp-admin/includes/ajax-actions.php:4594
 msgid "Sorry, you are not allowed to activate plugins on this site."
 msgstr "Sorry, you are not allowed to activate plugins on this site."
 
-#: wp-admin/includes/ajax-actions.php:4634 wp-admin/update.php:29
+#: wp-admin/includes/ajax-actions.php:4654 wp-admin/update.php:29
 #: wp-admin/update.php:57 wp-admin/update.php:80
 msgid "Sorry, you are not allowed to update plugins for this site."
 msgstr "Sorry, you are not allowed to update plugins for this site."
 
-#: wp-admin/includes/ajax-actions.php:4780
+#: wp-admin/includes/ajax-actions.php:4800
 msgid "Plugin could not be deleted."
 msgstr "Plugin could not be deleted."
 
@@ -12887,7 +12897,7 @@ msgstr "Sorry, you are not allowed to edit the links for this site."
 msgid "(Private post)"
 msgstr "(Private post)"
 
-#: wp-admin/includes/ajax-actions.php:4305 wp-admin/update.php:211
+#: wp-admin/includes/ajax-actions.php:4319 wp-admin/update.php:211
 #: wp-admin/update.php:234
 msgid "Sorry, you are not allowed to update themes for this site."
 msgstr "Sorry, you are not allowed to update themes for this site."
@@ -12928,7 +12938,7 @@ msgstr "Scroll"
 msgid "https://wordpress.org/plugins/"
 msgstr "https://en-gb.wordpress.org/plugins/"
 
-#: wp-admin/includes/ajax-actions.php:2598
+#: wp-admin/includes/ajax-actions.php:2612
 msgid "Sorry, you are not allowed to attach files to this post."
 msgstr "Sorry, you are not allowed to attach files to this post."
 
@@ -13039,61 +13049,61 @@ msgstr "Downloading installation package from %s&#8230;"
 msgid "https://wordpress.org/about/license/"
 msgstr "https://en-gb.wordpress.org/about/license/"
 
-#: wp-admin/includes/ajax-actions.php:5147
+#: wp-admin/includes/ajax-actions.php:5167
 msgid "Invalid email address in request."
 msgstr "Invalid email address in request."
 
-#: wp-admin/includes/ajax-actions.php:5188
+#: wp-admin/includes/ajax-actions.php:5208
 msgid "Eraser index cannot be less than one."
 msgstr "Eraser index cannot be less than one."
 
-#: wp-admin/includes/ajax-actions.php:5008
-#: wp-admin/includes/ajax-actions.php:5196
+#: wp-admin/includes/ajax-actions.php:5028
+#: wp-admin/includes/ajax-actions.php:5216
 msgid "Page index cannot be less than one."
 msgstr "Page index cannot be less than one."
 
 #. translators: %d: Eraser array index.
-#: wp-admin/includes/ajax-actions.php:5205
+#: wp-admin/includes/ajax-actions.php:5225
 msgid "Expected an array describing the eraser at index %d."
 msgstr "Expected an array describing the eraser at index %d."
 
 #. translators: %d: Eraser array index.
-#: wp-admin/includes/ajax-actions.php:5210
+#: wp-admin/includes/ajax-actions.php:5230
 msgid "Eraser array at index %d does not include a friendly name."
 msgstr "Eraser array at index %d does not include a friendly name."
 
 #. translators: 1: Eraser friendly name, 2: Eraser array index.
-#: wp-admin/includes/ajax-actions.php:5246
+#: wp-admin/includes/ajax-actions.php:5266
 msgid "Did not receive array from %1$s eraser (index %2$d)."
 msgstr "Did not receive array from %1$s eraser (index %2$d)."
 
 #. translators: 1: Eraser friendly name, 2: Eraser array index.
-#: wp-admin/includes/ajax-actions.php:5257
+#: wp-admin/includes/ajax-actions.php:5277
 msgid "Expected items_removed key in response array from %1$s eraser (index %2$d)."
 msgstr "Expected items_removed key in response array from %1$s eraser (index %2$d)."
 
 #. translators: 1: Eraser friendly name, 2: Eraser array index.
-#: wp-admin/includes/ajax-actions.php:5268
+#: wp-admin/includes/ajax-actions.php:5288
 msgid "Expected items_retained key in response array from %1$s eraser (index %2$d)."
 msgstr "Expected items_retained key in response array from %1$s eraser (index %2$d)."
 
 #. translators: 1: Eraser friendly name, 2: Eraser array index.
-#: wp-admin/includes/ajax-actions.php:5279
+#: wp-admin/includes/ajax-actions.php:5299
 msgid "Expected messages key in response array from %1$s eraser (index %2$d)."
 msgstr "Expected messages key in response array from %1$s eraser (index %2$d)."
 
 #. translators: 1: Eraser friendly name, 2: Eraser array index.
-#: wp-admin/includes/ajax-actions.php:5290
+#: wp-admin/includes/ajax-actions.php:5310
 msgid "Expected messages key to reference an array in response array from %1$s eraser (index %2$d)."
 msgstr "Expected messages key to reference an array in response array from %1$s eraser (index %2$d)."
 
 #. translators: 1: Eraser friendly name, 2: Eraser array index.
-#: wp-admin/includes/ajax-actions.php:5301
+#: wp-admin/includes/ajax-actions.php:5321
 msgid "Expected done flag in response array from %1$s eraser (index %2$d)."
 msgstr "Expected done flag in response array from %1$s eraser (index %2$d)."
 
-#: wp-admin/includes/ajax-actions.php:4937
-#: wp-admin/includes/ajax-actions.php:5127
+#: wp-admin/includes/ajax-actions.php:4957
+#: wp-admin/includes/ajax-actions.php:5147
 msgid "Invalid request ID."
 msgstr "Invalid request ID."
 
@@ -13140,7 +13150,7 @@ msgstr "Remove request"
 msgid "Force erase personal data"
 msgstr "Force erase personal data"
 
-#: wp-admin/includes/ajax-actions.php:4955
+#: wp-admin/includes/ajax-actions.php:4975
 msgid "A valid email address must be given."
 msgstr "A valid email address must be given."
 
@@ -13161,72 +13171,72 @@ msgstr "Email sent."
 msgid "Copy suggested policy text from %s."
 msgstr "Copy suggested policy text from %s."
 
-#: wp-admin/includes/ajax-actions.php:4950
-#: wp-admin/includes/ajax-actions.php:5141
+#: wp-admin/includes/ajax-actions.php:4970
+#: wp-admin/includes/ajax-actions.php:5161
 msgid "Invalid request type."
 msgstr "Invalid request type."
 
-#: wp-admin/includes/ajax-actions.php:4959
+#: wp-admin/includes/ajax-actions.php:4979
 msgid "Missing exporter index."
 msgstr "Missing exporter index."
 
-#: wp-admin/includes/ajax-actions.php:4965
-#: wp-admin/includes/ajax-actions.php:5157
+#: wp-admin/includes/ajax-actions.php:4985
+#: wp-admin/includes/ajax-actions.php:5177
 msgid "Missing page index."
 msgstr "Missing page index."
 
-#: wp-admin/includes/ajax-actions.php:4994
+#: wp-admin/includes/ajax-actions.php:5014
 msgid "An exporter has improperly used the registration filter."
 msgstr "An exporter has improperly used the registration filter."
 
-#: wp-admin/includes/ajax-actions.php:5000
+#: wp-admin/includes/ajax-actions.php:5020
 msgid "Exporter index cannot be negative."
 msgstr "Exporter index cannot be negative."
 
-#: wp-admin/includes/ajax-actions.php:5004
+#: wp-admin/includes/ajax-actions.php:5024
 msgid "Exporter index is out of range."
 msgstr "Exporter index is out of range."
 
 #. translators: %s: Exporter array index.
-#: wp-admin/includes/ajax-actions.php:5018
+#: wp-admin/includes/ajax-actions.php:5038
 msgid "Expected an array describing the exporter at index %s."
 msgstr "Expected an array describing the exporter at index %s."
 
 #. translators: %s: Exporter friendly name.
-#: wp-admin/includes/ajax-actions.php:5034
+#: wp-admin/includes/ajax-actions.php:5054
 msgid "Exporter does not include a callback: %s."
 msgstr "Exporter does not include a callback: %s."
 
 #. translators: %s: Exporter friendly name.
-#: wp-admin/includes/ajax-actions.php:5041
+#: wp-admin/includes/ajax-actions.php:5061
 msgid "Exporter callback is not a valid callback: %s."
 msgstr "Exporter callback is not a valid callback: %s."
 
 #. translators: %s: Exporter friendly name.
-#: wp-admin/includes/ajax-actions.php:5055
+#: wp-admin/includes/ajax-actions.php:5075
 msgid "Expected response as an array from exporter: %s."
 msgstr "Expected response as an array from exporter: %s."
 
 #. translators: %s: Exporter friendly name.
-#: wp-admin/includes/ajax-actions.php:5062
+#: wp-admin/includes/ajax-actions.php:5082
 msgid "Expected data in response array from exporter: %s."
 msgstr "Expected data in response array from exporter: %s."
 
 #. translators: %s: Exporter friendly name.
-#: wp-admin/includes/ajax-actions.php:5069
+#: wp-admin/includes/ajax-actions.php:5089
 msgid "Expected data array in response array from exporter: %s."
 msgstr "Expected data array in response array from exporter: %s."
 
 #. translators: %s: Exporter friendly name.
-#: wp-admin/includes/ajax-actions.php:5076
+#: wp-admin/includes/ajax-actions.php:5096
 msgid "Expected done (boolean) in response array from exporter: %s."
 msgstr "Expected done (boolean) in response array from exporter: %s."
 
-#: wp-admin/includes/ajax-actions.php:5151
+#: wp-admin/includes/ajax-actions.php:5171
 msgid "Missing eraser index."
 msgstr "Missing eraser index."
 
-#: wp-admin/includes/ajax-actions.php:5192
+#: wp-admin/includes/ajax-actions.php:5212
 msgid "Eraser index is out of range."
 msgstr "Eraser index is out of range."
 
@@ -13239,7 +13249,7 @@ msgid "Sorry, you are not allowed to erase personal data on this site."
 msgstr "Sorry, you are not allowed to erase personal data on this site."
 
 #. translators: %s: Exporter array index.
-#: wp-admin/includes/ajax-actions.php:5025
+#: wp-admin/includes/ajax-actions.php:5045
 msgid "Exporter array at index %s does not include a friendly name."
 msgstr "Exporter array at index %s does not include a friendly name."
 
@@ -14039,18 +14049,18 @@ msgstr "Erase personal data list navigation"
 msgid "Erase personal data list"
 msgstr "Erase personal data list"
 
-#: wp-admin/includes/ajax-actions.php:4941
-#: wp-admin/includes/ajax-actions.php:5132
+#: wp-admin/includes/ajax-actions.php:4961
+#: wp-admin/includes/ajax-actions.php:5152
 msgid "Sorry, you are not allowed to perform this action."
 msgstr "Sorry, you are not allowed to perform this action."
 
 #. translators: %s: Eraser friendly name.
-#: wp-admin/includes/ajax-actions.php:5219
+#: wp-admin/includes/ajax-actions.php:5239
 msgid "Eraser does not include a callback: %s."
 msgstr "Eraser does not include a callback: %s."
 
 #. translators: %s: Eraser friendly name.
-#: wp-admin/includes/ajax-actions.php:5229
+#: wp-admin/includes/ajax-actions.php:5249
 msgid "Eraser callback is not valid: %s."
 msgstr "Eraser callback is not valid: %s."
 
@@ -14147,7 +14157,7 @@ msgstr "Erasure completed."
 msgid "Data erasure has failed."
 msgstr "Data erasure has failed."
 
-#: wp-admin/includes/ajax-actions.php:2515
+#: wp-admin/includes/ajax-actions.php:2529
 msgid "Upload failed. Please reload and try again."
 msgstr "Upload failed. Please reload and try again."
 
@@ -14581,20 +14591,20 @@ msgstr "To manage themes on your site, visit the Themes page: %s"
 msgid "You cannot reply to a comment on a draft post."
 msgstr "You cannot reply to a comment on a draft post."
 
-#: wp-admin/includes/ajax-actions.php:5549
+#: wp-admin/includes/ajax-actions.php:5569
 msgid "Invalid data. No selected item."
 msgstr "Invalid data. No selected item."
 
-#: wp-admin/includes/ajax-actions.php:5555
+#: wp-admin/includes/ajax-actions.php:5575
 msgid "Invalid data. Unknown state."
 msgstr "Invalid data. Unknown state."
 
-#: wp-admin/includes/ajax-actions.php:5560
-#: wp-admin/includes/ajax-actions.php:5585
+#: wp-admin/includes/ajax-actions.php:5580
+#: wp-admin/includes/ajax-actions.php:5605
 msgid "Invalid data. Unknown type."
 msgstr "Invalid data. Unknown type."
 
-#: wp-admin/includes/ajax-actions.php:5589
+#: wp-admin/includes/ajax-actions.php:5609
 msgid "Invalid data. The item does not exist."
 msgstr "Invalid data. The item does not exist."
 
@@ -14657,7 +14667,7 @@ msgstr "Maximum size of an uploaded file"
 msgid "Max effective file size"
 msgstr "Maximum effective file size"
 
-#: wp-admin/includes/ajax-actions.php:5567
+#: wp-admin/includes/ajax-actions.php:5587
 msgid "Sorry, you are not allowed to modify plugins."
 msgstr "Sorry, you are not allowed to modify plugins."
 
@@ -14708,10 +14718,10 @@ msgstr "Erase personal data"
 
 #. translators: 1: The Site Health action that is no longer used by core. 2:
 #. The new function that replaces it.
-#: wp-admin/includes/ajax-actions.php:5361
-#: wp-admin/includes/ajax-actions.php:5394
-#: wp-admin/includes/ajax-actions.php:5427
-#: wp-admin/includes/ajax-actions.php:5477
+#: wp-admin/includes/ajax-actions.php:5381
+#: wp-admin/includes/ajax-actions.php:5414
+#: wp-admin/includes/ajax-actions.php:5447
+#: wp-admin/includes/ajax-actions.php:5497
 msgid "The Site Health check for %1$s has been replaced with %2$s."
 msgstr "The Site Health check for %1$s has been replaced with %2$s."
 
@@ -14767,12 +14777,12 @@ msgstr "Copy suggested policy text to clipboard"
 msgid "Contact information"
 msgstr "Contact information"
 
-#: wp-admin/includes/ajax-actions.php:5623
+#: wp-admin/includes/ajax-actions.php:5643
 msgid "Cannot send password reset, permission denied."
 msgstr "Cannot send password reset, permission denied."
 
 #. translators: %s: User's display name.
-#: wp-admin/includes/ajax-actions.php:5633
+#: wp-admin/includes/ajax-actions.php:5653
 msgid "A password reset link was emailed to %s."
 msgstr "A password reset link was emailed to %s."
 
@@ -15209,7 +15219,7 @@ msgid "Install Now"
 msgstr "Install now"
 
 #. translators: %s: Plugin name.
-#: wp-admin/includes/ajax-actions.php:4587
+#: wp-admin/includes/ajax-actions.php:4607
 msgid "%s is already active."
 msgstr "%s is already active."
 
@@ -15720,7 +15730,7 @@ msgid "Go Back"
 msgstr "Go Back"
 
 #: wp-admin/comment.php:295 wp-admin/edit-comments.php:300
-#: wp-admin/includes/comment.php:55
+#: wp-admin/includes/comment.php:57
 msgid "Sorry, you are not allowed to edit comments on this post."
 msgstr "Sorry, you are not allowed to edit comments on this post."
 
@@ -15780,7 +15790,7 @@ msgstr "This comment is currently marked as spam."
 msgid "This comment is currently in the Trash."
 msgstr "This comment is currently in the Bin."
 
-#: wp-admin/about.php:414
+#: wp-admin/about.php:534
 msgid "Go to Dashboard"
 msgstr "Go to Dashboard"
 
@@ -15852,15 +15862,15 @@ msgstr "For more information:"
 msgid "Caution:"
 msgstr "Caution:"
 
-#: wp-admin/about.php:407
+#: wp-admin/about.php:527
 msgid "Go to Dashboard &rarr; Updates"
 msgstr "Go to Dashboard &rarr; Updates"
 
-#: wp-admin/about.php:414
+#: wp-admin/about.php:534
 msgid "Go to Dashboard &rarr; Home"
 msgstr "Go to Dashboard &rarr; Home"
 
-#: wp-admin/about.php:201
+#: wp-admin/about.php:321
 msgid "Welcome to WordPress 6.9"
 msgstr "Welcome to WordPress 6.9"
 
@@ -15869,28 +15879,30 @@ msgstr "Welcome to WordPress 6.9"
 msgid "What&#8217;s New"
 msgstr "What&#8217;s New"
 
-#: wp-admin/about.php:427
+#: wp-admin/about.php:547
 msgid "Maintenance Release"
 msgstr "Maintenance Release"
 
-#: wp-admin/about.php:430
+#: wp-admin/about.php:550
 msgid "Security Release"
 msgstr "Security Release"
 
-#: wp-admin/about.php:433
+#: wp-admin/about.php:553
 msgid "Maintenance and Security Release"
 msgstr "Maintenance and Security Release"
 
 #. translators: %s: WordPress version.
 #. translators: %s: WordPress version number.
 #: wp-admin/about.php:70 wp-admin/about.php:90 wp-admin/about.php:110
-#: wp-admin/about.php:155 wp-admin/about.php:439
+#: wp-admin/about.php:150 wp-admin/about.php:170 wp-admin/about.php:190
+#: wp-admin/about.php:210 wp-admin/about.php:230 wp-admin/about.php:275
+#: wp-admin/about.php:559
 msgid "<strong>Version %s</strong> addressed some security issues."
 msgstr "<strong>Version %s</strong> addressed some security issues."
 
 #. translators: %s: WordPress version.
 #. translators: 1: WordPress version number, 2: Plural number of bugs.
-#: wp-admin/about.php:130 wp-admin/about.php:175 wp-admin/about.php:442
+#: wp-admin/about.php:250 wp-admin/about.php:295 wp-admin/about.php:562
 msgid "<strong>Version %1$s</strong> addressed %2$s bug."
 msgid_plural "<strong>Version %1$s</strong> addressed %2$s bugs."
 msgstr[0] "<strong>Version %1$s</strong> addressed %2$s bug."
@@ -15898,7 +15910,7 @@ msgstr[1] "<strong>Version %1$s</strong> addressed %2$s bugs."
 
 #. translators: 1: WordPress version number, 2: Plural number of bugs. Singular
 #. security issue.
-#: wp-admin/about.php:448
+#: wp-admin/about.php:568
 msgid "<strong>Version %1$s</strong> addressed a security issue and fixed %2$s bug."
 msgid_plural "<strong>Version %1$s</strong> addressed a security issue and fixed %2$s bugs."
 msgstr[0] "<strong>Version %1$s</strong> addressed a security issue and fixed %2$s bug."
@@ -15906,7 +15918,7 @@ msgstr[1] "<strong>Version %1$s</strong> addressed a security issue and fixed %2
 
 #. translators: 1: WordPress version number, 2: Plural number of bugs. More
 #. than one security issue.
-#: wp-admin/about.php:454
+#: wp-admin/about.php:574
 msgid "<strong>Version %1$s</strong> addressed some security issues and fixed %2$s bug."
 msgid_plural "<strong>Version %1$s</strong> addressed some security issues and fixed %2$s bugs."
 msgstr[0] "<strong>Version %1$s</strong> addressed some security issues and fixed %2$s bug."
@@ -15915,8 +15927,10 @@ msgstr[1] "<strong>Version %1$s</strong> addressed some security issues and fixe
 #. translators: %s: HelpHub URL.
 #. translators: %s: Documentation URL.
 #: wp-admin/about.php:77 wp-admin/about.php:97 wp-admin/about.php:117
-#: wp-admin/about.php:142 wp-admin/about.php:162 wp-admin/about.php:187
-#: wp-admin/about.php:460
+#: wp-admin/about.php:137 wp-admin/about.php:157 wp-admin/about.php:177
+#: wp-admin/about.php:197 wp-admin/about.php:217 wp-admin/about.php:237
+#: wp-admin/about.php:262 wp-admin/about.php:282 wp-admin/about.php:307
+#: wp-admin/about.php:580
 msgid "For more information, see <a href=\"%s\">the release notes</a>."
 msgstr "For more information, see <a href=\"%s\">the release notes</a>."
 
@@ -15976,20 +15990,21 @@ msgstr "In response to"
 msgid "Submitted on"
 msgstr "Submitted on"
 
-#: wp-admin/about.php:428
+#: wp-admin/about.php:548
 msgid "Maintenance Releases"
 msgstr "Maintenance Releases"
 
-#: wp-admin/about.php:431
+#: wp-admin/about.php:551
 msgid "Security Releases"
 msgstr "Security Releases"
 
-#: wp-admin/about.php:65 wp-admin/about.php:434
+#: wp-admin/about.php:65 wp-admin/about.php:554
 msgid "Maintenance and Security Releases"
 msgstr "Maintenance and Security Releases"
 
+#. translators: %s: WordPress version.
 #. translators: %s: WordPress version number.
-#: wp-admin/about.php:437
+#: wp-admin/about.php:130 wp-admin/about.php:557
 msgid "<strong>Version %s</strong> addressed one security issue."
 msgstr "<strong>Version %s</strong> addressed one security issue."
 
@@ -16096,7 +16111,7 @@ msgstr "No, I do not approve of this connection"
 msgid "You will be returned to the WordPress Dashboard, and no changes will be made."
 msgstr "You will be returned to the WordPress Dashboard, and no changes will be made."
 
-#: wp-admin/about.php:407
+#: wp-admin/about.php:527
 msgid "Go to Updates"
 msgstr "Go to Updates"
 
@@ -16137,7 +16152,7 @@ msgstr[0] "This will grant access to <a href=\"%1$s\">the %2$s site on the netwo
 msgstr[1] "This will grant access to <a href=\"%1$s\">all %2$s sites on the network as you have Super Admin rights</a>."
 
 #. translators: %s: Version number.
-#: wp-admin/about.php:323
+#: wp-admin/about.php:443
 msgid "Learn more about WordPress %s"
 msgstr "Learn more about WordPress %s"
 
@@ -16147,22 +16162,22 @@ msgid "https://make.wordpress.org/core/wordpress-%s-field-guide/"
 msgstr "https://make.wordpress.org/core/wordpress-%s-field-guide/"
 
 #. translators: 1: WordPress version number, 2: Link to update WordPress
-#: wp-admin/about.php:463
+#: wp-admin/about.php:583
 msgid "Important! Your version of WordPress (%1$s) is no longer supported, you will not receive any security updates for your website. To keep your site secure, please <a href=\"%2$s\">update to the latest version of WordPress</a>."
 msgstr "Important! Your version of WordPress (%1$s) is no longer supported, you will not receive any security updates for your website. To keep your site secure, please <a href=\"%2$s\">update to the latest version of WordPress</a>."
 
 #. translators: 1: WordPress version number, 2: Link to update WordPress
-#: wp-admin/about.php:466
+#: wp-admin/about.php:586
 msgid "Important! Your version of WordPress (%1$s) will stop receiving security updates in the near future. To keep your site secure, please <a href=\"%2$s\">update to the latest version of WordPress</a>."
 msgstr "Important! Your version of WordPress (%1$s) will stop receiving security updates in the near future. To keep your site secure, please <a href=\"%2$s\">update to the latest version of WordPress</a>."
 
 #. translators: %s: The major version of WordPress for this branch.
-#: wp-admin/about.php:469
+#: wp-admin/about.php:589
 msgid "This is the final release of WordPress %s"
 msgstr "This is the final release of WordPress %s"
 
 #. translators: The localized WordPress download URL.
-#: wp-admin/about.php:472
+#: wp-admin/about.php:592
 msgid "https://wordpress.org/download/"
 msgstr "https://en-gb.wordpress.org/download/"
 
@@ -16191,7 +16206,7 @@ msgid "<a href=\"https://wordpress.org/support/forums/\">Support forums</a>"
 msgstr "<a href=\"https://wordpress.org/support/forums/\">Support forums</a>"
 
 #. translators: 1: Learn WordPress link, 2: Workshops link.
-#: wp-admin/about.php:332
+#: wp-admin/about.php:452
 msgid "<a href=\"%1$s\">Learn WordPress</a> is a free resource for new and experienced WordPress users. Learn is stocked with how-to videos on using various features in WordPress, <a href=\"%2$s\">interactive workshops</a> for exploring topics in-depth, and lesson plans for diving deep into specific areas of WordPress."
 msgstr "<a href=\"%1$s\">Learn WordPress</a> is a free resource for new and experienced WordPress users. Learn is stocked with how-to videos on using various features in WordPress, <a href=\"%2$s\">interactive workshops</a> for exploring topics in-depth, and lesson plans for diving deep into specific areas of WordPress."
 
@@ -16321,25 +16336,27 @@ msgstr "https://make.wordpress.org/contribute/"
 
 #. translators: %s: WordPress version.
 #: wp-admin/about.php:80 wp-admin/about.php:100 wp-admin/about.php:120
-#: wp-admin/about.php:145 wp-admin/about.php:165 wp-admin/about.php:190
+#: wp-admin/about.php:140 wp-admin/about.php:160 wp-admin/about.php:180
+#: wp-admin/about.php:200 wp-admin/about.php:220 wp-admin/about.php:240
+#: wp-admin/about.php:265 wp-admin/about.php:285 wp-admin/about.php:310
 msgid "https://wordpress.org/support/wordpress-version/version-%s/"
 msgstr "https://wordpress.org/support/wordpress-version/version-%s/"
 
 #. translators: %s: WordPress version number.
-#: wp-admin/about.php:391
+#: wp-admin/about.php:511
 msgid "Explore the WordPress %s Field Guide. Learn about the changes in this release with detailed developer notes to help you build with WordPress."
 msgstr "Explore the WordPress %s Field Guide. Learn about the changes in this release with detailed developer notes to help you build with WordPress."
 
 #. translators: %s: WordPress version number.
-#: wp-admin/about.php:364
+#: wp-admin/about.php:484
 msgid "Read the WordPress %s Release Notes for information on installation, enhancements, fixed issues, release contributors, learning resources, and the list of file changes."
 msgstr "Read the WordPress %s Release Notes for information on installation, enhancements, fixed issues, release contributors, learning resources, and the list of file changes."
 
-#: wp-admin/about.php:276
+#: wp-admin/about.php:396
 msgid "Performance updates"
 msgstr "Performance updates"
 
-#: wp-admin/about.php:285
+#: wp-admin/about.php:405
 msgid "Accessibility improvements"
 msgstr "Accessibility improvements"
 
@@ -16347,12 +16364,12 @@ msgstr "Accessibility improvements"
 msgid "Created by a worldwide team of passionate individuals"
 msgstr "Created by a worldwide team of passionate individuals"
 
-#: wp-admin/about.php:293
+#: wp-admin/about.php:413
 msgid "And much more"
 msgstr "And much more"
 
 #. translators: %s: Version number.
-#: wp-admin/about.php:299
+#: wp-admin/about.php:419
 msgid "For a comprehensive overview of all the new features and enhancements in WordPress %s, please visit the feature-showcase website."
 msgstr "For a comprehensive overview of all the new features and enhancements in WordPress %s, please visit the feature-showcase website."
 
@@ -16361,74 +16378,74 @@ msgstr "For a comprehensive overview of all the new features and enhancements in
 msgid "https://wordpress.org/download/releases/%s/"
 msgstr "https://en-gb.wordpress.org/download/releases/%s/"
 
-#: wp-admin/about.php:307
+#: wp-admin/about.php:427
 msgid "See everything new"
 msgstr "See everything new"
 
 #. translators: %s: WordPress version number.
-#: wp-admin/about.php:354
+#: wp-admin/about.php:474
 msgid "WordPress %s Release Notes"
 msgstr "WordPress %s Release Notes"
 
 #. translators: %s: WordPress version number.
-#: wp-admin/about.php:381
+#: wp-admin/about.php:501
 msgid "WordPress %s Field Guide"
 msgstr "WordPress %s Field Guide"
 
-#: wp-admin/about.php:202
+#: wp-admin/about.php:322
 msgid "WordPress 6.9 introduces a more intuitive way to create content, together. Every detail is designed to fit your creative flow, from Notes that let you collaborate directly in the editor to a powerful Command Palette that helps you reach every part of your site."
 msgstr "WordPress 6.9 introduces a more intuitive way to create content, together. Every detail is designed to fit your creative flow, from Notes that let you collaborate directly in the editor to a powerful Command Palette that helps you reach every part of your site."
 
-#: wp-admin/about.php:208
+#: wp-admin/about.php:328
 msgctxt "about page section title"
 msgid "Notes"
 msgstr "Notes"
 
-#: wp-admin/about.php:210
+#: wp-admin/about.php:330
 msgid "Leave feedback right where you’re working."
 msgstr "Leave feedback right where you’re working."
 
-#: wp-admin/about.php:211
+#: wp-admin/about.php:331
 msgid "With notes attached directly to blocks, your team can stay aligned, track changes, and turn feedback into action all in one place. Whether you&#8217;re working on copy or refining design, collaboration happens seamlessly on the canvas itself."
 msgstr "With notes attached directly to blocks, your team can stay aligned, track changes, and turn feedback into action all in one place. Whether you&#8217;re working on copy or refining design, collaboration happens seamlessly on the canvas itself."
 
-#: wp-admin/about.php:228
+#: wp-admin/about.php:348
 msgid "Visual drag and drop"
 msgstr "Visual drag and drop"
 
-#: wp-admin/about.php:230
+#: wp-admin/about.php:350
 msgid "Design flows naturally."
 msgstr "Design flows naturally."
 
-#: wp-admin/about.php:231
+#: wp-admin/about.php:351
 msgid "Building layouts is now more intuitive and flexible with clear drag handles and a live preview that shows exactly what you&#8217;re moving—a faster way to build pages."
 msgstr "Building layouts is now more intuitive and flexible with clear drag handles and a live preview that shows exactly what you&#8217;re moving—a faster way to build pages."
 
-#: wp-admin/about.php:238
+#: wp-admin/about.php:358
 msgid "Command Palette, everywhere"
 msgstr "Command Palette, everywhere"
 
-#: wp-admin/about.php:240
+#: wp-admin/about.php:360
 msgid "Your tools are always at hand."
 msgstr "Your tools are always at hand."
 
-#: wp-admin/about.php:241
+#: wp-admin/about.php:361
 msgid "Access the Command Palette from any part of your site, whether you&#8217;re writing your latest post, deep in design in the Site Editor, or browsing your plugins. Everything you need, just a few keystrokes away."
 msgstr "Access the Command Palette from any part of your site, whether you&#8217;re writing your latest post, deep in design in the Site Editor, or browsing your plugins. Everything you need, just a few keystrokes away."
 
-#: wp-admin/about.php:258
+#: wp-admin/about.php:378
 msgid "Fit text to container"
 msgstr "Fit text to container"
 
-#: wp-admin/about.php:260
+#: wp-admin/about.php:380
 msgid "Content that adapts."
 msgstr "Content that adapts."
 
-#: wp-admin/about.php:261
+#: wp-admin/about.php:381
 msgid "A new typography option for text-based blocks, starting with the Paragraph and Heading blocks, that automatically adjusts font size to fill its container perfectly. Ideal for banners, callouts, and standout moments in your design. No manual tweaks, just an instant clean design."
 msgstr "A new typography option for text-based blocks, starting with the Paragraph and Heading blocks, that automatically adjusts font size to fill its container perfectly. Ideal for banners, callouts, and standout moments in your design. No manual tweaks, just an instant clean design."
 
-#: wp-admin/about.php:286
+#: wp-admin/about.php:406
 msgid "70+ accessibility fixes and enhancements focus on central areas of the WordPress experience. From globally hiding CSS-generated content from assistive technology and improvements to screen reader announcements and user experience, to fixing cursor position and keeping typing focus when clicking on an autocomplete suggestion item."
 msgstr "70+ accessibility fixes and enhancements focus on central areas of the WordPress experience. From globally hiding CSS-generated content from assistive technology and improvements to screen reader announcements and user experience, to fixing cursor position and keeping typing focus when clicking on an autocomplete suggestion item."
 
@@ -16437,6 +16454,6 @@ msgstr "70+ accessibility fixes and enhancements focus on central areas of the W
 msgid "%s has failed to upload."
 msgstr "%s has failed to upload."
 
-#: wp-admin/about.php:277
+#: wp-admin/about.php:397
 msgid "WordPress 6.9 includes a broad set of performance enhancements. A better <abbr>LCP</abbr> (Largest Contentful Paint) metric is achieved through improved loading of conditional and inlined stylesheets, script loading with fetchpriority support, and additional core optimizations. Editor advances include fixes for layout shifts caused by the Video block and faster loading of the terms selector."
 msgstr "WordPress 6.9 includes a broad set of performance enhancements. A better <abbr>LCP</abbr> (Largest Contentful Paint) metric is achieved through improved loading of conditional and inlined style sheets, script loading with fetchpriority support, and additional core optimisations. Editor advances include fixes for layout shifts caused by the Video block and faster loading of the terms selector."
